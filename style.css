@@ -1,0 +1,154 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* --- Root Variables --- */
+:root {
+    --bs-warning-rgb: 249, 178, 61; /* #F9B23D */
+    --bs-warning: #F9B23D;
+    --bs-dark-rgb: 26, 26, 26;
+    --bs-dark: #1a1a1a;
+    --bs-black: #000;
+}
+
+/* --- Base Styling --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-padding-top: 70px; /* Offset for fixed navbar */
+}
+
+/* --- Buttons --- */
+.btn-warning {
+    background-color: var(--bs-warning);
+    border-color: var(--bs-warning);
+    color: var(--bs-black);
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+}
+.btn-warning:hover {
+    background-color: #e09e36;
+    border-color: #e09e36;
+    color: var(--bs-black);
+}
+
+/* --- Header --- */
+
+.navbar {
+     background: transparent;
+  backdrop-filter: blur(10px);
+}
+.navbar-brand {
+    color: var(--bs-warning);
+}
+.navbar-brand:hover {
+    color: #fff;
+}
+.nav-link {
+    font-weight: 500;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('img/black-white-photo-muscular-build-man-using-sports-chalk-hands-while-weightlifting-gym.jpg') no-repeat center center;
+    background-size: cover;
+    color: #fff;
+}
+.vertical-text {
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: right center;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 2px;
+}
+
+/* --- Trainers Gallery --- */
+.trainer-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.375rem; /* Bootstrap's 'rounded' class */
+}
+.trainer-card img {
+    transition: transform 0.4s ease;
+}
+.trainer-card:hover img {
+    transform: scale(1.1);
+}
+
+/* --- Pricing --- */
+.card-pricing {
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+.card-pricing:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.card-pricing-pro {
+    background-color: var(--bs-dark);
+    color: #fff;
+    border: 2px solid var(--bs-warning);
+}
+.card-pricing-pro h5, .card-pricing-pro h1 {
+    color: var(--bs-warning);
+}
+.card-pricing-pro .text-muted {
+    color: #999 !important;
+}
+.card-pricing ul li {
+    font-weight: 500;
+}
+
+/* --- Testimonials --- */
+.avatar-group .avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #ddd;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: grayscale(80%);
+    opacity: 0.7;
+}
+.avatar-group .avatar:hover,
+.avatar-group .avatar.active {
+    border-color: var(--bs-warning);
+    transform: scale(1.1);
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    color: #000;
+    opacity: 0.7;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    color: var(--bs-warning);
+}
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    display: none; /* Hide default icons */
+}
+.carousel-control-prev i,
+.carousel-control-next i {
+    font-size: 1.5rem;
+}
+
+/* --- CTA --- */
+.cta-section h2 {
+    color: var(--bs-warning);
+}
+
+/* --- Footer --- */
+.footer-link {
+    color: #a0a0a0;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.footer-link:hover {
+    color: #fff;
+}
